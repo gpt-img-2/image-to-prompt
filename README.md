@@ -1,5 +1,7 @@
 # Image to Prompt: Turn Reference Images into Reusable AI Prompts
 
+English · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md)
+
 **Image to prompt** is a structured method for converting a reference image into an editable generation brief. It identifies subject, composition, camera, light, materials, color, typography, and exclusions instead of guessing a single vague caption.
 
 [Analyze an image with the free Image to Prompt tool](https://image3.org/image-to-prompt?utm_source=github&utm_medium=repo&utm_campaign=github_image_to_prompt&utm_content=readme_primary)
